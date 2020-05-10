@@ -16,14 +16,14 @@ There are two roles you can sign up for, _student_ and _teaching assistant_. You
 ### The Introduction Phase 
 A two weeks long introduction to JavaScript, HTML, CSS, React and Git.
 
-Start:  15 June 2020
-End:  28 June 2020
+* Start date:  15 June 2020
+* End date:  28 June 2020
 
 ### The App Development Phase
 A four weeks long group project where you will plan and develop your own web application in groups of 3-4 people.
 
-Start:  29 June 2020
-End:  26 July 2020
+* Start date:  29 June 2020
+* End date:  26 July 2020
 
 ### Preparations
 We will work with git, a version management tool and a way to collaborate on code, so you will need to create an account on [github.com](github.com).
