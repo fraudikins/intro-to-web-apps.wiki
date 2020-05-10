@@ -2,7 +2,7 @@
 
 Welcome to the introductory course in _applications for the Internet_ with React! 
 
-The course is held on [ShanniiWrites Forums](https://forum.shanniiwrites.com/), please head over there to [signup](https://forum.shanniiwrites.com/t/coding-school-sign-ups/9259).
+The course is held on the [ShanniiWrites Forums](https://forum.shanniiwrites.com/), please head over there to [signup](https://forum.shanniiwrites.com/t/coding-school-sign-ups/9259).
 
 ## About the Course
 This is a six week long course where you will, in groups of 3-4 people, develop your own web application using the framework React.
