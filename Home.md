@@ -13,7 +13,7 @@ The two weeks long introduction is not obligatory but recommended if you’re ne
 
 There are two roles you can sign up for, _student_ and _teaching assistant_. You can sign up for one or both roles. The teaching assistant’s job is mainly to help out if there are any questions so they would need to know some programming.
 
-### The Introduction Phase 
+### The Introductory Phase 
 A two weeks long introduction to JavaScript, HTML, CSS, React and Git.
 
 * Start date:  15 June 2020
